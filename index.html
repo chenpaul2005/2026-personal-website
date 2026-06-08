@@ -5,53 +5,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>個人網頁 — 陳柏任</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
+    <script src="app.js?v=2" defer></script>
 </head>
 
 <body>
-    <div class="container">
-        <header>
-            <h1>個人網頁</h1>
-            <p class="subtitle">陳柏任</p>
-        </header>
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="eyebrow">東吳大學 資料科學系</p>
+                <h1>陳柏任</h1>
+                <p class="subtitle">二A・12173108</p>
+                <p class="intro">這是我的個人網頁，整理我的基本資料、社群連結，以及 GitHub 上公開的程式專案。</p>
 
-        <main>
-            <section class="profile">
-                <div class="photo-placeholder">
-                    <img src="images/profile.jpg" alt="陳柏任的個人照片">
-                </div>
-            </section>
-
-            <section class="info">
-                <h2>基本資料</h2>
-                <dl>
-                    <dt>姓名</dt>
-                    <dd>陳柏任</dd>
-                    <dt>學校</dt>
-                    <dd>東吳大學</dd>
-                    <dt>系所</dt>
-                    <dd>資料科學系</dd>
-                    <dt>班級</dt>
-                    <dd>二A</dd>
-                    <dt>學號</dt>
-                    <dd>12173108</dd>
-                </dl>
-            </section>
-
-            <section class="social">
-                <h2>社群連結</h2>
                 <div class="social-links">
                     <a href="https://github.com/chenpaul2005" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <a href="https://www.facebook.com/chen.bai.ren.191462" target="_blank" rel="noopener noreferrer">Facebook</a>
                     <a href="https://www.instagram.com/chenpaul2005/" target="_blank" rel="noopener noreferrer">Instagram</a>
                 </div>
-            </section>
-        </main>
+            </div>
 
-        <footer>
-            <p>東吳大學 資料科學系 課程作業</p>
-        </footer>
-    </div>
+            <div class="hero-photo">
+                <img src="images/profile.jpg" alt="陳柏任的個人照片">
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        <section class="info">
+            <h2>基本資料</h2>
+            <dl>
+                <dt>姓名</dt>
+                <dd>陳柏任</dd>
+                <dt>學校</dt>
+                <dd>東吳大學</dd>
+                <dt>系所</dt>
+                <dd>資料科學系</dd>
+                <dt>班級</dt>
+                <dd>二A</dd>
+                <dt>學號</dt>
+                <dd>12173108</dd>
+            </dl>
+        </section>
+
+        <section class="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <p class="eyebrow">GitHub Repositories</p>
+                <h2 id="projects-title">公開專案</h2>
+                <p>以下列表會自動從我的 GitHub 公開 repository 載入，包含專案名稱與描述。</p>
+            </div>
+
+            <div id="project-list" class="project-grid" aria-live="polite">
+                <article class="project-card project-card--loading">
+                    <h3>載入中...</h3>
+                    <p>正在取得 GitHub 公開專案。</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>東吳大學 資料科學系 課程作業</p>
+    </footer>
 </body>
 
 </html>
